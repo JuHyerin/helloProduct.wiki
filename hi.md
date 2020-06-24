@@ -1,2 +1,2 @@
 hi. i'm testing
-![category_pm](./images/category_pm.png)
+![카테고리 결과물](./images/category_pm.PNG)
