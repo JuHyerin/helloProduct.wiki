@@ -24,8 +24,7 @@
 ![after](https://user-images.githubusercontent.com/55668658/85840975-609de180-b7d8-11ea-86ed-d55b957a053b.PNG)
 
 
-# Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡
-쳐해서 보여라.
+# Spring Boot의 actuator를 활용한 Products REST API에 대한 URL Mapping 정보
 ![map1](https://user-images.githubusercontent.com/55668658/85840997-68f61c80-b7d8-11ea-9792-11719ca239c7.PNG)
 ![map2](https://user-images.githubusercontent.com/55668658/85840994-67c4ef80-b7d8-11ea-9264-fa305fe1dd02.PNG)
 ![map3](https://user-images.githubusercontent.com/55668658/85840996-68f61c80-b7d8-11ea-93b9-f69db8698b94.PNG)
