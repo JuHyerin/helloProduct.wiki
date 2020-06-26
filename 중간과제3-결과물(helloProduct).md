@@ -1,7 +1,7 @@
 ## Before DataBase
 ![begin](https://user-images.githubusercontent.com/55668658/85840874-377d5100-b7d8-11ea-89c4-c7946e5cb109.PNG)
 
-## Create/Add(POST): create new product
+## Create/Add(POST): create new product->id=11
  POST http://localhost:9090/api/v1/products
 ![postProducts](https://user-images.githubusercontent.com/55668658/85840890-3fd58c00-b7d8-11ea-8a33-517163dfb27d.PNG)
 
@@ -13,15 +13,16 @@
  Fetch all products of a category: http://localhost:9090/api/v1/products/category/{category}
 ![category_pm](https://user-images.githubusercontent.com/55668658/85840934-524fc580-b7d8-11ea-946e-80c6a08a8ed9.PNG)
 
-## Update (PUT): modify values of product with id=N
+## Update (PUT): modify values of product with id=2
  PUT http://localhost: 9090/api/v1/products/{id}
 ![putProdcutId](https://user-images.githubusercontent.com/55668658/85842062-07cf4880-b7da-11ea-8094-7c8860bdd751.PNG)
 
-## Delete (DELETE): delete product with id=N
+## Delete (DELETE): delete product with id=5
  DELETE http://localhost:9090/api/v1/products/{id}
 ![delete](https://user-images.githubusercontent.com/55668658/85840951-5b409700-b7d8-11ea-99f6-b7568e46a137.PNG)
 
 ## After DataBase
+id-11이 추가, id-2가 수정, id-5가 삭제되었습니다.
 ![after](https://user-images.githubusercontent.com/55668658/85840975-609de180-b7d8-11ea-86ed-d55b957a053b.PNG)
 
 
