@@ -15,6 +15,7 @@
 
 ## Update (PUT): modify values of product with id=N
  PUT http://localhost: 9090/api/v1/products/{id}
+![putProdcutId](https://user-images.githubusercontent.com/55668658/85842062-07cf4880-b7da-11ea-8094-7c8860bdd751.PNG)
 
 ## Delete (DELETE): delete product with id=N
  DELETE http://localhost:9090/api/v1/products/{id}
